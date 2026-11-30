@@ -1,0 +1,11 @@
+SCREENSHOT PER IL REPOSITORY Progetti-Database-SQL
+
+1. Estrai questo ZIP sul Mac.
+2. Apri su GitHub il repository gia creato Progetti-Database-SQL.
+3. Seleziona Add file > Upload files.
+4. Carica le cartelle screenshots e documentazione-originale, piu il file GALLERIA-SCHEMI.md.
+5. Non sostituire il tuo README.md esistente.
+6. Premi Commit changes.
+7. Apri GALLERIA-SCHEMI.md su GitHub per visualizzare gli screenshot.
+
+NOTA: Nel file originale condiviso non erano presenti screenshot di Cisco o JavaScript/JSON.
