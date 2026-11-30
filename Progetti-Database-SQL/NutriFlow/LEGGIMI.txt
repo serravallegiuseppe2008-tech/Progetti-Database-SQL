@@ -1,0 +1,29 @@
+NUTRIFLOW — VERSIONE PROFILO & PROGRESSI CORRETTA
+
+AVVIO
+1. Apri Terminale.
+2. Entra nella cartella che contiene avvia.py.
+3. Esegui: python3 avvia.py
+4. Apri http://127.0.0.1:5000
+
+SE HAI GIÀ UN DATABASE
+Copia il tuo vecchio file nutriflow.db dentro questa cartella PRIMA di avviare.
+NutriFlow aggiornerà automaticamente la struttura senza cancellare account, pasti o storico.
+
+CORREZIONI DI QUESTA VERSIONE
+- Peso giornaliero -> ricalcolo immediato di BMR, TDEE, BMI e calorie obiettivo.
+- Macro automatici: 0 resta davvero "automatico" e non diventa un valore fisso dopo il salvataggio.
+- Obiettivi personalizzati dei macro preservati separatamente dai valori calcolati.
+- Grafici del peso e calorie più stabili al ridimensionamento e al cambio tema.
+- Eliminazione di un peso: il profilo si riallinea all'ultimo peso registrato disponibile.
+- Validazione migliore dei dati del profilo.
+
+PER MODIFICARE IL CODICE
+- templates/*.html = pagine
+- static/style.css = grafica
+- static/app.js = diario
+- static/profile.js = profilo e grafici
+- server.py = backend e SQLite
+
+Dopo modifiche HTML/CSS/JS: salva e usa CMD+SHIFT+R nel browser.
+Dopo modifiche a server.py: riavvia il server.

@@ -1,0 +1,42 @@
+MUSEODB — VERSIONE MODIFICABILE (MAC)
+===================================
+
+PER SALVARE DAVVERO I NUOVI RECORD
+
+1. Estrai lo ZIP e apri la cartella "Museo_Browser_Modificabile".
+2. Premi tasto destro nella cartella (o apri il Terminale).
+3. Se usi il Terminale, digita: cd [spazio] e TRASCINA LA CARTELLA
+   nella finestra del Terminale. Premi Invio.
+4. Avvia:
+
+      python3 server.py
+
+5. Visita http://127.0.0.1:8765/ (dovrebbe aprirsi da solo).
+6. Seleziona ARTISTI, MUSEI, FINANZIATORI, OPERE o FINANZIAMENTI.
+7. Premi "+ Nuovo record", compila i campi e premi "Salva nel database".
+8. Vedrai il messaggio di conferma e il nuovo record comparirà nella tabella.
+   Il dato resta nel file museo.db anche dopo aver chiuso il programma.
+
+ALTERNATIVA
+Puoi fare doppio clic su "Avvia Museo.command" per avviare il server.
+Se il Mac non lo apre, usa il Terminale come descritto sopra.
+
+ATTENZIONE
+Non aprire "museo_browser.html" con doppio clic se vuoi modificare i dati:
+quella modalità mostra soltanto una copia dei dati a scopo di consultazione.
+Per modificare il database devi usare http://127.0.0.1:8765/ con Python acceso.
+
+Se il comando "python3" non funziona, installa Python 3.
+
+COME FUNZIONA
+La pagina manda il nuovo record a "server.py", che esegue un INSERT
+nella tabella SQLite corretta. Le chiavi esterne vanno selezionate
+fra gli artisti, musei e finanziatori già esistenti.
+I numeri di codice e le partite IVA non possono essere duplicati.
+
+NOTA
+Il server è locale: funziona sul tuo Mac, non è pubblicato su Internet.
+Per chiuderlo, torna nel Terminale e premi Ctrl+C.
+
+Contenuti: museo.db (120 record), server.py, museo_browser.html,
+Avvia Museo.command, aggiungi_20_istanze.sql e LEGGIMI.txt.

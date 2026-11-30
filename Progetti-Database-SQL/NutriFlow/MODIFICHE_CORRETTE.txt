@@ -1,0 +1,33 @@
+NUTRIFLOW — CORREZIONI PROFILO & PROGRESSI
+
+1. PESO GIORNALIERO
+- Quando salvi un nuovo peso, il profilo aggiorna subito il peso corrente.
+- Vengono ricalcolati subito BMR, TDEE, BMI e calorie obiettivo.
+- I macro automatici vengono ricalcolati sul nuovo obiettivo calorico.
+
+2. MACRO AUTOMATICI
+- Nel profilo, 0 significa davvero "automatico".
+- I valori automatici non vengono più salvati per errore come valori personalizzati.
+- Il diario continua a ricevere i valori effettivi calcolati.
+
+3. MACRO PERSONALIZZATI
+- Proteine, carboidrati e grassi personalizzati vengono salvati separatamente.
+- Se cambi peso o metabolismo, un macro personalizzato resta invariato.
+- I macro lasciati a 0 continuano invece ad aggiornarsi automaticamente.
+
+4. COMPATIBILITÀ DATABASE VECCHIO
+- Puoi copiare il tuo vecchio nutriflow.db nella nuova cartella.
+- All'avvio il database viene aggiornato automaticamente.
+- Account, pasti, alimenti personalizzati e storico non vengono cancellati.
+
+5. GRAFICI
+- Grafico peso e calorie ridisegnati correttamente al cambio tema.
+- Ridimensionare la finestra non genera più continue richieste al server.
+
+6. ELIMINAZIONE PESO
+- Se elimini un peso, il profilo si riallinea all'ultimo peso registrato disponibile.
+
+FILE PRINCIPALMENTE MODIFICATI
+- server.py
+- static/profile.js
+- static/app.js
